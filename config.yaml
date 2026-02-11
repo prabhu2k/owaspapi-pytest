@@ -1,0 +1,13 @@
+base_url: "https://target-api.com"
+
+input:
+  type: postman
+  file: samples/postman_collection.json
+
+ssl:
+  verify: true
+  ca_bundle: null
+  client_cert: null
+
+headers:
+  Content-Type: application/json
